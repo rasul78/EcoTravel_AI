@@ -1,0 +1,3 @@
+email:rasul_abilmazhinov@epam.com
+GitHub:https://github.com/rasul78/EcoTravel_AI.git
+youtube:
